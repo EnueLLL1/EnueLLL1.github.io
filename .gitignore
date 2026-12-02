@@ -1,0 +1,13 @@
+# Segredos e variáveis locais (nunca subir em repo público)
+.env
+.env.*
+*.key
+*.pem
+
+# Logs e arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
+
+# Backup HTML antigo gerado antes da modularização
+portf_lio_back_end_emanuel_gomes_bispo_enuelll1_github_pages.html

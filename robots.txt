@@ -1,0 +1,6 @@
+# Olá, dev ou recrutador curioso!
+# Site 100% estático — zero segredos, zero .env, zero WordPress.
+# Repositório: https://github.com/EnueLLL1
+
+User-agent: *
+Allow: /

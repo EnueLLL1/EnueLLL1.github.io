@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emanuel Gomes Bispo (@EnueLLL1) · Engenharia Back-end & Sistemas</title>
+  <meta name="description" content="Portfólio de Engenharia de Software Back-end de Emanuel Gomes Bispo (@EnueLLL1), estudante da UNEB (Campus II, Alagoinhas - BA). Java 21, Spring Boot, SQL, Rust e Sistemas Distribuídos." />
+
+  <!-- Tipografia editorial e técnica: Newsreader (títulos), Inter (leitura) e JetBrains Mono (terminal/metadados) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body id="topo">
+
+  <!-- ========================================================================
+       SPRITE INLINE DO SISTEMA DE ÍCONES AUTORAIS (DRAW-ICONS)
+       Grade rígida 24x24 | Traço 1.65px | Chanfros 45° | Duotone var(--icon-fill) | Nós #f26522
+       ======================================================================== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <!-- 1. icon-terminal -->
+    <symbol id="icon-terminal" viewBox="0 0 24 24">
+      <polygon points="4,4 20,4 22,6 22,18 20,20 4,20 2,18 2,6" fill="var(--icon-fill)" stroke="currentColor" />
+      <polyline points="6,9 10,12 6,15" fill="none" stroke="currentColor" />
+      <line x1="12" y1="15" x2="17" y2="15" stroke="currentColor" />
+      <rect x="17" y="7" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 2. icon-github -->
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <rect x="4" y="4" width="4" height="4" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="4" y="16" width="4" height="4" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="16" y="7" width="4" height="4" fill="var(--icon-fill)" stroke="currentColor" />
+      <line x1="6" y1="8" x2="6" y2="16" stroke="currentColor" />
+      <polyline points="18,11 18,14 14,18 8,18" fill="none" stroke="currentColor" />
+      <rect x="17" y="8" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 3. icon-linkedin -->
+    <symbol id="icon-linkedin" viewBox="0 0 24 24">
+      <polygon points="5,2 22,2 22,19 19,22 2,22 2,5" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="6" y="6" width="2" height="2" fill="var(--highlight)" stroke="none" />
+      <line x1="7" y1="10" x2="7" y2="18" stroke="currentColor" />
+      <polyline points="11,18 11,10 15,10 17,12 17,18" fill="none" stroke="currentColor" />
+    </symbol>
+
+    <!-- 4. icon-sun -->
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <polygon points="10,7 14,7 17,10 17,14 14,17 10,17 7,14 7,10" fill="var(--icon-fill)" stroke="currentColor" />
+      <line x1="12" y1="2" x2="12" y2="4.5" stroke="currentColor" />
+      <line x1="12" y1="19.5" x2="12" y2="22" stroke="currentColor" />
+      <line x1="2" y1="12" x2="4.5" y2="12" stroke="currentColor" />
+      <line x1="19.5" y1="12" x2="22" y2="12" stroke="currentColor" />
+      <line x1="4.8" y1="4.8" x2="6.5" y2="6.5" stroke="currentColor" />
+      <line x1="17.5" y1="17.5" x2="19.2" y2="19.2" stroke="currentColor" />
+      <line x1="19.2" y1="4.8" x2="17.5" y2="6.5" stroke="currentColor" />
+      <line x1="6.5" y1="17.5" x2="4.8" y2="19.2" stroke="currentColor" />
+      <rect x="11" y="11" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 5. icon-moon -->
+    <symbol id="icon-moon" viewBox="0 0 24 24">
+      <polygon points="13,3 8,3 4,7 4,17 8,21 17,21 20,17 14,17 11,14 11,8 14,5" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="17" y="5" width="2" height="2" fill="var(--highlight)" stroke="none" />
+      <rect x="17" y="10" width="2" height="2" fill="currentColor" stroke="none" />
+    </symbol>
+
+    <!-- 6. icon-play -->
+    <symbol id="icon-play" viewBox="0 0 24 24">
+      <polygon points="6,4 10,4 20,11 20,13 10,20 6,20" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="8.5" y="11" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 7. icon-pause -->
+    <symbol id="icon-pause" viewBox="0 0 24 24">
+      <polygon points="5,4 10,4 10,18 8,20 5,20" fill="var(--icon-fill)" stroke="currentColor" />
+      <polygon points="14,4 19,4 19,18 17,20 14,20" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="15.5" y="6.5" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 8. icon-replay -->
+    <symbol id="icon-replay" viewBox="0 0 24 24">
+      <polygon points="7,6 17,6 20,9 20,15 17,18 7,18 4,15 4,9" fill="var(--icon-fill)" stroke="none" />
+      <polyline points="18,12 18,16 15,19 8,19 5,16 5,8 8,5 16,5" fill="none" stroke="currentColor" />
+      <polyline points="13,2 16,5 13,8" fill="none" stroke="currentColor" />
+      <rect x="17" y="11" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 9. icon-check -->
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <polygon points="5,3 19,3 21,5 21,19 19,21 5,21 3,19 3,5" fill="var(--icon-fill)" stroke="currentColor" />
+      <polyline points="7,12.5 10.5,16 17,9" fill="none" stroke="currentColor" />
+      <rect x="16" y="8" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 10. icon-x-mark -->
+    <symbol id="icon-x-mark" viewBox="0 0 24 24">
+      <polygon points="5,3 19,3 21,5 21,19 19,21 5,21 3,19 3,5" fill="var(--icon-fill)" stroke="currentColor" />
+      <line x1="8" y1="8" x2="16" y2="16" stroke="currentColor" />
+      <line x1="16" y1="8" x2="8" y2="16" stroke="currentColor" />
+      <rect x="11" y="11" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 11. icon-arrow-right -->
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <rect x="3" y="9" width="6" height="6" fill="var(--icon-fill)" stroke="currentColor" />
+      <line x1="9" y1="12" x2="18.5" y2="12" stroke="currentColor" />
+      <polyline points="15,8 19,12 15,16" fill="none" stroke="currentColor" />
+      <rect x="5" y="11" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 12. icon-external-link -->
+    <symbol id="icon-external-link" viewBox="0 0 24 24">
+      <polygon points="4,8 14,8 16,10 16,20 4,20" fill="var(--icon-fill)" stroke="none" />
+      <polyline points="11,6 4,6 4,20 18,20 18,13" fill="none" stroke="currentColor" />
+      <polyline points="14,4 20,4 20,10" fill="none" stroke="currentColor" />
+      <line x1="11" y1="13" x2="19.5" y2="4.5" stroke="currentColor" />
+      <rect x="19" y="3" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 13. icon-layers -->
+    <symbol id="icon-layers" viewBox="0 0 24 24">
+      <polygon points="12,3 21,7.5 12,12 3,7.5" fill="var(--icon-fill)" stroke="currentColor" />
+      <polyline points="3,12 12,16.5 21,12" fill="none" stroke="currentColor" />
+      <polyline points="3,16.5 12,21 21,16.5" fill="none" stroke="currentColor" />
+      <rect x="11" y="6.5" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 14. icon-cpu -->
+    <symbol id="icon-cpu" viewBox="0 0 24 24">
+      <polygon points="7,5 17,5 19,7 19,17 17,19 7,19 5,17 5,7" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="9.5" y="9.5" width="5" height="5" fill="none" stroke="currentColor" />
+      <line x1="9" y1="2" x2="9" y2="5" stroke="currentColor" />
+      <line x1="15" y1="2" x2="15" y2="5" stroke="currentColor" />
+      <line x1="9" y1="19" x2="9" y2="22" stroke="currentColor" />
+      <line x1="15" y1="19" x2="15" y2="22" stroke="currentColor" />
+      <line x1="2" y1="9" x2="5" y2="9" stroke="currentColor" />
+      <line x1="2" y1="15" x2="5" y2="15" stroke="currentColor" />
+      <line x1="19" y1="9" x2="22" y2="9" stroke="currentColor" />
+      <line x1="19" y1="15" x2="22" y2="15" stroke="currentColor" />
+      <rect x="11" y="11" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 15. icon-network -->
+    <symbol id="icon-network" viewBox="0 0 24 24">
+      <rect x="9.5" y="3" width="5" height="5" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="3" y="16" width="5" height="5" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="16" y="16" width="5" height="5" fill="var(--icon-fill)" stroke="currentColor" />
+      <line x1="12" y1="8" x2="12" y2="12" stroke="currentColor" />
+      <polyline points="5.5,16 5.5,12 18.5,12 18.5,16" fill="none" stroke="currentColor" />
+      <rect x="11" y="11" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 16. icon-database -->
+    <symbol id="icon-database" viewBox="0 0 24 24">
+      <polygon points="6,4 18,4 20,6 20,9 18,11 6,11 4,9 4,6" fill="var(--icon-fill)" stroke="currentColor" />
+      <polyline points="4,9 4,14 6,16 18,16 20,14 20,9" fill="none" stroke="currentColor" />
+      <polyline points="4,14 4,19 6,21 18,21 20,19 20,14" fill="none" stroke="currentColor" />
+      <rect x="15.5" y="6.5" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 17. icon-icons-grid -->
+    <symbol id="icon-icons-grid" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="14" y="3" width="7" height="7" fill="none" stroke="currentColor" />
+      <rect x="3" y="14" width="7" height="7" fill="none" stroke="currentColor" />
+      <polygon points="14,14 21,14 21,19 19,21 14,21" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="16.5" y="5.5" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 18. icon-file-pdf (Baixar CV em PDF) -->
+    <symbol id="icon-file-pdf" viewBox="0 0 24 24">
+      <polygon points="5,2 15,2 20,7 20,22 5,22" fill="var(--icon-fill)" stroke="currentColor" />
+      <polyline points="14,2 14,8 20,8" fill="none" stroke="currentColor" />
+      <line x1="12" y1="11" x2="12" y2="18" stroke="currentColor" />
+      <polyline points="9,15.5 12,18.5 15,15.5" fill="none" stroke="currentColor" />
+      <rect x="7.5" y="6" width="2.2" height="2.2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 19. icon-copy (Copiar E-mail) -->
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <polygon points="9,3 19,3 21,5 21,16 9,16" fill="var(--icon-fill)" stroke="currentColor" />
+      <polyline points="15,16 15,21 4,21 4,8 9,8" fill="none" stroke="currentColor" />
+      <rect x="15.5" y="6" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 20. icon-mail (E-mail) -->
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <polygon points="4,5 20,5 22,7 22,17 20,19 4,19 2,17 2,7" fill="var(--icon-fill)" stroke="currentColor" />
+      <polyline points="3,7 12,13.5 21,7" fill="none" stroke="currentColor" />
+      <rect x="11" y="12.5" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 21. icon-proj-erp (Emblema: erp-java & merkatus) -->
+    <symbol id="icon-proj-erp" viewBox="0 0 24 24">
+      <polygon points="4,6 12,3 20,6 12,9" fill="var(--icon-fill)" stroke="currentColor" />
+      <polyline points="4,12 12,15 20,12" fill="none" stroke="currentColor" />
+      <polyline points="4,18 12,21 20,18" fill="none" stroke="currentColor" />
+      <line x1="12" y1="9" x2="12" y2="21" stroke="currentColor" />
+      <rect x="11" y="5" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 22. icon-proj-av3 (Emblema: AV3 Distributed Image Engine) -->
+    <symbol id="icon-proj-av3" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="14" y="3" width="7" height="7" fill="none" stroke="currentColor" />
+      <rect x="3" y="14" width="7" height="7" fill="none" stroke="currentColor" />
+      <polygon points="14,14 21,14 21,19 19,21 14,21" fill="var(--icon-fill)" stroke="currentColor" />
+      <line x1="10" y1="6.5" x2="14" y2="6.5" stroke="currentColor" />
+      <line x1="10" y1="17.5" x2="14" y2="17.5" stroke="currentColor" />
+      <line x1="6.5" y1="10" x2="6.5" y2="14" stroke="currentColor" />
+      <line x1="17.5" y1="10" x2="17.5" y2="14" stroke="currentColor" />
+      <rect x="16.5" y="16.5" width="2.2" height="2.2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 23. icon-proj-disrust (Emblema: Disrust P2P) -->
+    <symbol id="icon-proj-disrust" viewBox="0 0 24 24">
+      <polygon points="12,8 16,12 12,16 8,12" fill="var(--icon-fill)" stroke="currentColor" />
+      <line x1="12" y1="6" x2="12" y2="8" stroke="currentColor" />
+      <line x1="6.5" y1="17" x2="9.5" y2="14.5" stroke="currentColor" />
+      <line x1="17.5" y1="17" x2="14.5" y2="14.5" stroke="currentColor" />
+      <line x1="7" y1="19" x2="17" y2="19" stroke="currentColor" />
+      <rect x="10" y="2" width="4" height="4" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="3" y="17" width="4" height="4" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="17" y="17" width="4" height="4" fill="var(--icon-fill)" stroke="currentColor" />
+      <rect x="11" y="11" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+
+    <!-- 24. icon-proj-shredder (Emblema: token-shredder-glass) -->
+    <symbol id="icon-proj-shredder" viewBox="0 0 24 24">
+      <polygon points="3,4 21,4 15,12 15,18 9,18 9,12" fill="var(--icon-fill)" stroke="currentColor" />
+      <line x1="6" y1="7" x2="18" y2="7" stroke="currentColor" />
+      <line x1="8" y1="10" x2="16" y2="10" stroke="currentColor" />
+      <line x1="12" y1="18" x2="12" y2="21" stroke="currentColor" />
+      <rect x="11" y="19.5" width="2" height="2" fill="var(--highlight)" stroke="none" />
+    </symbol>
+  </svg>
+
+  <!-- ========================================================================
+       CABEÇALHO STICKY EM LINHA ÚNICA (375PX-SAFE)
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-link">
+        <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-terminal"></use></svg>
+        <span>emanuel.dev</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#decisoes" class="nav-link">Decisões</a>
+        <a href="#console" class="nav-link">Console</a>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Alternar tema e animação de fundo">
+          <svg id="themeIcon" class="ico ico-xs" aria-hidden="true"><use href="#icon-moon"></use></svg>
+          <span id="themeLabel">DARK · ASCII</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         HERO — TRIAGEM RÁPIDA (RH + TIME TÉCNICO) & BOOT SEQUENCE
+         ====================================================================== -->
+    <section id="heroSection" class="hero" aria-label="Apresentação profissional">
+      <canvas id="heroFxCanvas" class="fx-canvas-layer" aria-hidden="true"></canvas>
+      <div class="hero-mask" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div>
+          <h1 class="hero-title">Engenharia Back-end, APIs REST e sistemas distribuídos.</h1>
+          <p class="hero-lead">
+            Sou <strong>Emanuel Gomes Bispo</strong> (<code>@EnueLLL1</code>), estudante de Engenharia de Software na <strong>UNEB</strong> (Campus II, Alagoinhas - BA). Desenvolvo serviços corporativos em <strong>Java 21 &amp; Spring Boot</strong>, modelagem <strong>SQL</strong>, sistemas nativos em <strong>Rust</strong> e ferramentas CLI em <strong>Node.js</strong>.
+          </p>
+          <p class="hero-availability">
+            Disponível para Estágio e Desenvolvedor Back-end Júnior (remoto ou presencial na região).
+          </p>
+
+          <div class="hero-actions">
+            <button id="heroCvBtn" type="button" class="btn-primary">
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-file-pdf"></use></svg>
+              <span>Baixar CV (PDF)</span>
+            </button>
+
+            <button id="heroCopyEmailBtn" type="button" class="btn-secondary btn-email">
+              <svg id="heroCopyEmailIcon" class="ico ico-sm" aria-hidden="true"><use href="#icon-copy"></use></svg>
+              <span id="heroCopyEmailText">eg121745@gmail.com</span>
+            </button>
+
+            <a data-profile-link="github" href="https://github.com/EnueLLL1" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-github"></use></svg>
+              <span>GitHub</span>
+              <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
+            </a>
+
+            <a data-profile-link="linkedin" href="https://www.linkedin.com/in/emanuel-gomes-bispo" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+              <span>LinkedIn</span>
+              <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Boot Sequence ao vivo no palco direito/inferior -->
+        <div class="boot-window" aria-label="Sequência de inicialização dos serviços do portfólio">
+          <div class="boot-bar">
+            <div class="boot-bar-left">
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-terminal"></use></svg>
+              <span>emanuel@uneb: ~/boot.log</span>
+            </div>
+            <button id="replayBootBtn" type="button" class="boot-replay-btn">
+              <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-replay"></use></svg>
+              <span>Replay boot</span>
+            </button>
+          </div>
+          <div id="bootBody" class="boot-body" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <!-- Controle discreto da animação ativa (ASCII Flow / Dot Screen) -->
+      <div class="container fx-control-bar">
+        <div class="fx-control" role="status" aria-live="polite">
+          <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-network"></use></svg>
+          <span id="fxLabel">FX: ASCII FLOW</span>
+          <button id="fxPauseBtn" type="button" class="fx-toggle-btn">
+            <svg id="fxPauseIcon" class="ico ico-xs" aria-hidden="true"><use href="#icon-pause"></use></svg>
+            <span id="fxPauseText">Pausar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         RESUMO TÉCNICO / STACK DE MERCADO (2 COLUNAS ESCANEÁVEIS)
+         ====================================================================== -->
+    <section id="stack" class="section" aria-label="Resumo técnico e stack de mercado">
+      <div class="container">
+        <h2 class="section-heading">Stack Técnica</h2>
+        <p class="section-intro">
+          Base voltada à entrega de back-end corporativo com arquitetura limpa e testes, combinada com fundamentos sólidos de sistemas, redes e computação distribuída.
+        </p>
+
+        <div class="stack-grid">
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <div class="stack-card-icon" aria-hidden="true">
+                <svg class="ico ico-md"><use href="#icon-layers"></use></svg>
+              </div>
+              <h3 class="stack-card-title">Back-end Corporativo &amp; Web</h3>
+            </div>
+            <p class="stack-card-desc">
+              Construção de APIs REST previsíveis, modelagem relacional, separação em camadas e automação de testes para manutenção segura em equipe.
+            </p>
+            <ul class="skill-list">
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>Java 21</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>Spring Boot</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>APIs REST</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-database"></use></svg>SQL &amp; Relacional</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-layers"></use></svg>Camadas (C/S/R)</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>Testes JUnit</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-github"></use></svg>Git / GitHub</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-terminal"></use></svg>Node.js</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <div class="stack-card-icon" aria-hidden="true">
+                <svg class="ico ico-md"><use href="#icon-cpu"></use></svg>
+              </div>
+              <h3 class="stack-card-title">Sistemas, Redes &amp; Concorrência</h3>
+            </div>
+            <p class="stack-card-desc">
+              Desenvolvimento de baixo overhead em memória e rede, protocolos ponto a ponto e processamento paralelo em CPU e GPU.
+            </p>
+            <ul class="skill-list">
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-cpu"></use></svg>Rust (ed. 2021)</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-network"></use></svg>Sockets TCP</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-network"></use></svg>Java RMI</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-cpu"></use></svg>Multithreading</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-cpu"></use></svg>MPJ/MPI &amp; OpenCL</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-network"></use></svg>P2P (iroh)</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-database"></use></svg>redb Embarcado</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>rustls / WASAPI</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ESTUDOS DE CASO & 8 DECISÕES DE ARQUITETURA (100% VERIFICÁVEIS)
+         ====================================================================== -->
+    <section id="projetos" class="section" aria-label="Estudos de caso e decisões de arquitetura">
+      <div class="container">
+        <h2 class="section-heading">Estudos de Caso e Decisões de Arquitetura</h2>
+        <p class="section-intro">
+          Quatro projetos reais documentados por seus fatos arquiteturais verificáveis, topologias de dados e 8 registros de decisão (ADRs) contrastando o que foi descartado, o que foi escolhido e o impacto prático no sistema.
+        </p>
+
+        <div class="projects-stack">
+
+          <!-- ================================================================
+               PROJETO 1: ERP-JAVA & MERKATUS (DESTAQUE CORPORATIVO)
+               ================================================================ -->
+          <article class="project-dossier">
+            <div class="project-top">
+              <div>
+                <div class="project-head-row">
+                  <div class="project-emblem" aria-hidden="true">
+                    <svg class="ico ico-xl"><use href="#icon-proj-erp"></use></svg>
+                  </div>
+                  <div>
+                    <h3 class="project-title">erp-java &amp; merkatus</h3>
+                    <p class="project-subtitle">Back-end Corporativo &amp; APIs REST · Java 21 · Spring Boot · SQL</p>
+                  </div>
+                </div>
+
+                <p class="project-summary">
+                  Sistemas back-end colaborativos focados em modelagem de domínio comercial, separação clara em camadas (Controller, Service e Repository), endpoints REST padronizados, integridade transacional em banco relacional e organização voltada à manutenção em equipe.
+                </p>
+
+                <div class="verified-facts">
+                  <div class="fact-box">
+                    <span class="fact-key">Stack</span>
+                    <span class="fact-val">Java 21 + Spring Boot</span>
+                  </div>
+                  <div class="fact-box">
+                    <span class="fact-key">Arquitetura</span>
+                    <span class="fact-val">Camadas + REST</span>
+                  </div>
+                  <div class="fact-box">
+                    <span class="fact-key">Dados</span>
+                    <span class="fact-val">Modelagem Relacional SQL</span>
+                  </div>
+                </div>
+
+                <a href="https://github.com/EnueLLL1/biblioteca-spring" target="_blank" rel="noopener noreferrer" class="repo-link">
+                  <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>Explorar Biblioteca Spring no GitHub</span>
+                  <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
+                </a>
+              </div>
+
+              <div class="topology-box">
+                <div class="topology-meta">
+                  <span>Fluxo em Camadas (REST -> Domínio -> SQL)</span>
+                  <span>Spring Boot + Java 21</span>
+                </div>
+                <svg class="topology-svg" viewBox="0 0 420 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado da arquitetura em camadas de erp-java e merkatus">
+                  <path d="M 106 82 L 154 82" stroke="#7ea896" stroke-width="1.6" class="flow-path" />
+                  <path d="M 256 82 L 304 82" stroke="#f26522" stroke-width="1.6" class="flow-path" />
+
+                  <circle r="3.4" fill="#68c296"><animateMotion dur="1.7s" repeatCount="indefinite" path="M 106 82 L 154 82" /></circle>
+                  <circle r="3.4" fill="#f26522"><animateMotion dur="1.7s" repeatCount="indefinite" path="M 256 82 L 304 82" /></circle>
+
+                  <rect x="12" y="46" width="94" height="72" rx="4" fill="#17211e" stroke="#7ea896" stroke-width="1.2" />
+                  <text x="59" y="76" text-anchor="middle" fill="#eaece8" font-size="9.5" font-weight="600" font-family="JetBrains Mono">Controller</text>
+                  <text x="59" y="95" text-anchor="middle" fill="#9eb0a8" font-size="8" font-family="JetBrains Mono">Endpoints REST</text>
+
+                  <rect x="154" y="40" width="102" height="84" rx="4" fill="#17211e" stroke="#eaece8" stroke-width="1.3" />
+                  <text x="205" y="74" text-anchor="middle" fill="#eaece8" font-size="10" font-weight="600" font-family="JetBrains Mono">Service</text>
+                  <text x="205" y="93" text-anchor="middle" fill="#68c296" font-size="8" font-family="JetBrains Mono">Regras de Domínio</text>
+
+                  <rect x="304" y="46" width="104" height="72" rx="4" fill="#17211e" stroke="#f26522" stroke-width="1.3" />
+                  <text x="356" y="76" text-anchor="middle" fill="#eaece8" font-size="9.5" font-weight="600" font-family="JetBrains Mono">Repository</text>
+                  <text x="356" y="95" text-anchor="middle" fill="#68c296" font-size="8" font-family="JetBrains Mono">SQL Relacional</text>
+                </svg>
+              </div>
+            </div>
+
+            <div id="decisoes" class="adr-section">
+              <div class="adr-grid">
+                <div class="adr-card">
+                  <div>
+                    <span class="adr-code">ADR-01 · ISOLAMENTO DE REGRAS DE NEGÓCIO</span>
+                    <h4 class="adr-title">Camada de Serviço dedicada vs. lógica acoplada aos controllers</h4>
+                  </div>
+
+                  <div class="adr-block is-rejected">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+                      <span>Descartado</span>
+                    </span>
+                    <p>Concentrar validações de domínio, cálculos comerciais e chamadas diretas ao banco dentro dos controllers HTTP.</p>
+                  </div>
+
+                  <div class="adr-block is-chosen">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
+                      <span>Escolhido</span>
+                    </span>
+                    <p>Separação explícita em camadas (Controller, Service e Repository), deixando a camada HTTP restrita à entrada, validação de contrato e resposta.</p>
+                  </div>
+
+                  <div class="adr-block is-impact">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                      <span>Impacto real</span>
+                    </span>
+                    <p>Regras de negócio testáveis de forma independente da camada web e código mais legível para evolução paralela em equipe.</p>
+                  </div>
+                </div>
+
+                <div class="adr-card">
+                  <div>
+                    <span class="adr-code">ADR-02 · CONTRATOS REST &amp; PERSISTÊNCIA</span>
+                    <h4 class="adr-title">Contratos REST e repositório estruturado vs. consultas ad-hoc</h4>
+                  </div>
+
+                  <div class="adr-block is-rejected">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+                      <span>Descartado</span>
+                    </span>
+                    <p>Consultas SQL espalhadas sem padronização e exposição direta das entidades internas do banco nos payloads da API.</p>
+                  </div>
+
+                  <div class="adr-block is-chosen">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
+                      <span>Escolhido</span>
+                    </span>
+                    <p>Endpoints REST padronizados apoiados por camada de repositório estruturada e modelagem relacional com integridade transacional.</p>
+                  </div>
+
+                  <div class="adr-block is-impact">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                      <span>Impacto real</span>
+                    </span>
+                    <p>Operações comerciais consistentes no banco relacional e contratos de API previsíveis para qualquer cliente front-end ou integrador.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ================================================================
+               PROJETO 2: AV3 — DISTRIBUTED IMAGE ENGINE
+               ================================================================ -->
+          <article class="project-dossier">
+            <div class="project-top">
+              <div>
+                <div class="project-head-row">
+                  <div class="project-emblem" aria-hidden="true">
+                    <svg class="ico ico-xl"><use href="#icon-proj-av3"></use></svg>
+                  </div>
+                  <div>
+                    <h3 class="project-title">AV3 — Distributed Image Engine</h3>
+                    <p class="project-subtitle">Processamento Distribuído &amp; Testes · Java 21 · RMI · TCP · MPI · OpenCL · JUnit</p>
+                  </div>
+                </div>
+
+                <p class="project-summary">
+                  Motor de processamento de imagens com 4 estratégias de execução intercambiáveis (Sequencial, Multithreaded por blocos, Subprocessos MPJ/MPI e GPU via OpenCL), coordenado por Java RMI e Sockets TCP e validado por 29 testes automatizados em JUnit.
+                </p>
+
+                <div class="verified-facts">
+                  <div class="fact-box">
+                    <span class="fact-key">Motores de execução</span>
+                    <span class="fact-val">4 estratégias</span>
+                  </div>
+                  <div class="fact-box">
+                    <span class="fact-key">Testes automatizados</span>
+                    <span class="fact-val">29 testes JUnit</span>
+                  </div>
+                  <div class="fact-box">
+                    <span class="fact-key">Comunicação</span>
+                    <span class="fact-val">RMI + Sockets TCP</span>
+                  </div>
+                </div>
+
+                <a data-profile-link="github" href="https://github.com/EnueLLL1" target="_blank" rel="noopener noreferrer" class="repo-link">
+                  <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>Explorar no GitHub (@EnueLLL1)</span>
+                  <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
+                </a>
+              </div>
+
+              <div class="topology-box">
+                <div class="topology-meta">
+                  <span>Coordenação RMI/TCP -> 4 Backends de Execução</span>
+                  <span>29 testes JUnit</span>
+                </div>
+                <svg class="topology-svg" viewBox="0 0 420 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado dos 4 motores do AV3 Distributed Image Engine">
+                  <path d="M 122 85 C 164 85, 172 26, 224 26" stroke="#9eb0a8" stroke-width="1.4" class="flow-path" />
+                  <path d="M 122 85 C 164 85, 172 65, 224 65" stroke="#7ea896" stroke-width="1.5" class="flow-path" />
+                  <path d="M 122 85 C 164 85, 172 105, 224 105" stroke="#68c296" stroke-width="1.5" class="flow-path" />
+                  <path d="M 122 85 C 164 85, 172 144, 224 144" stroke="#f26522" stroke-width="1.6" class="flow-path" />
+
+                  <circle r="3" fill="#9eb0a8"><animateMotion dur="2.3s" repeatCount="indefinite" path="M 122 85 C 164 85, 172 26, 224 26" /></circle>
+                  <circle r="3.2" fill="#7ea896"><animateMotion dur="2.0s" repeatCount="indefinite" path="M 122 85 C 164 85, 172 65, 224 65" /></circle>
+                  <circle r="3.2" fill="#68c296"><animateMotion dur="1.8s" repeatCount="indefinite" path="M 122 85 C 164 85, 172 105, 224 105" /></circle>
+                  <circle r="3.5" fill="#f26522"><animateMotion dur="1.5s" repeatCount="indefinite" path="M 122 85 C 164 85, 172 144, 224 144" /></circle>
+
+                  <rect x="14" y="48" width="108" height="74" rx="4" fill="#17211e" stroke="#eaece8" stroke-width="1.3" />
+                  <text x="68" y="76" text-anchor="middle" fill="#eaece8" font-size="10" font-weight="600" font-family="JetBrains Mono">Coordenador</text>
+                  <text x="68" y="94" text-anchor="middle" fill="#68c296" font-size="8.5" font-family="JetBrains Mono">Java RMI</text>
+                  <text x="68" y="109" text-anchor="middle" fill="#9eb0a8" font-size="8" font-family="JetBrains Mono">Sockets TCP</text>
+
+                  <rect x="224" y="13" width="182" height="26" rx="4" fill="#17211e" stroke="#9eb0a8" stroke-width="1.1" />
+                  <text x="315" y="30" text-anchor="middle" fill="#eaece8" font-size="9" font-family="JetBrains Mono">1. Sequencial</text>
+
+                  <rect x="224" y="52" width="182" height="26" rx="4" fill="#17211e" stroke="#7ea896" stroke-width="1.2" />
+                  <text x="315" y="69" text-anchor="middle" fill="#eaece8" font-size="9" font-family="JetBrains Mono">2. Multithreaded Blocos</text>
+
+                  <rect x="224" y="92" width="182" height="26" rx="4" fill="#17211e" stroke="#68c296" stroke-width="1.2" />
+                  <text x="315" y="109" text-anchor="middle" fill="#eaece8" font-size="9" font-family="JetBrains Mono">3. Subprocessos MPJ/MPI</text>
+
+                  <rect x="224" y="131" width="182" height="26" rx="4" fill="#17211e" stroke="#f26522" stroke-width="1.3" />
+                  <text x="315" y="148" text-anchor="middle" fill="#eaece8" font-size="9" font-family="JetBrains Mono">4. GPU OpenCL</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="adr-section">
+              <div class="adr-grid">
+                <div class="adr-card">
+                  <div>
+                    <span class="adr-code">ADR-03 · CONTRATO DE EXECUÇÃO INTERCAMBIÁVEL</span>
+                    <h4 class="adr-title">4 backends desacoplados por contrato vs. execução monolítica</h4>
+                  </div>
+
+                  <div class="adr-block is-rejected">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+                      <span>Descartado</span>
+                    </span>
+                    <p>Implementar o processamento de imagem acoplado a um único fluxo sequencial em thread única, impossibilitando comparar paradigmas de concorrência.</p>
+                  </div>
+
+                  <div class="adr-block is-chosen">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
+                      <span>Escolhido</span>
+                    </span>
+                    <p>Desacoplar 4 motores sob o mesmo contrato de execução (Sequencial, Multithreaded por blocos, MPJ/MPI e OpenCL GPU) coordenados via RMI e Sockets TCP.</p>
+                  </div>
+
+                  <div class="adr-block is-impact">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                      <span>Impacto real</span>
+                    </span>
+                    <p>Alternância limpa entre estratégias de CPU, processos distribuídos e GPU sem duplicar o pipeline de entrada, divisão de trabalho ou saída.</p>
+                  </div>
+                </div>
+
+                <div class="adr-card">
+                  <div>
+                    <span class="adr-code">ADR-04 · QUALIDADE &amp; GARANTIA DE EQUIVALÊNCIA</span>
+                    <h4 class="adr-title">Suíte de 29 testes em JUnit vs. validação manual visual</h4>
+                  </div>
+
+                  <div class="adr-block is-rejected">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+                      <span>Descartado</span>
+                    </span>
+                    <p>Conferir o resultado dos filtros apenas abrindo imagens manualmente após cada alteração nos motores paralelos ou na camada de rede.</p>
+                  </div>
+
+                  <div class="adr-block is-chosen">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
+                      <span>Escolhido</span>
+                    </span>
+                    <p>Construir uma suíte automatizada com 29 testes unitários e de integração em JUnit cobrindo os motores e a comunicação distribuída.</p>
+                  </div>
+
+                  <div class="adr-block is-impact">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                      <span>Impacto real</span>
+                    </span>
+                    <p>Detecção imediata de regressões de concorrência ou bordas de bloco, garantindo que os motores produzam resultados coerentes entre si.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ================================================================
+               PROJETO 3: DISRUST (v1)
+               ================================================================ -->
+          <article class="project-dossier">
+            <div class="project-top">
+              <div>
+                <div class="project-head-row">
+                  <div class="project-emblem" aria-hidden="true">
+                    <svg class="ico ico-xl"><use href="#icon-proj-disrust"></use></svg>
+                  </div>
+                  <div>
+                    <h3 class="project-title">Disrust (v1)</h3>
+                    <p class="project-subtitle">Cliente P2P Nativo de Voz, Tela e Chat · Rust · iroh · redb · rustls · WASAPI · egui/wgpu</p>
+                  </div>
+                </div>
+
+                <p class="project-summary">
+                  Comunicação peer-to-peer sem servidor central, chat persistente com Merkle-DAG em <code>redb</code>, captura de áudio nativa via WASAPI e transmissão de tela 1080p60, compilado de forma enxuta no Windows sem <code>Electron/WebView</code>, <code>CMake</code>, <code>NASM</code> ou <code>aws-lc-sys</code>.
+                </p>
+
+                <div class="verified-facts">
+                  <div class="fact-box">
+                    <span class="fact-key">Servidor central</span>
+                    <span class="fact-val">0 (P2P iroh)</span>
+                  </div>
+                  <div class="fact-box">
+                    <span class="fact-key">Toolchain C/C++</span>
+                    <span class="fact-val">Sem CMake/NASM</span>
+                  </div>
+                  <div class="fact-box">
+                    <span class="fact-key">Persistência</span>
+                    <span class="fact-val">Merkle-DAG + redb</span>
+                  </div>
+                </div>
+
+                <a data-profile-link="github" href="https://github.com/EnueLLL1" target="_blank" rel="noopener noreferrer" class="repo-link">
+                  <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>Explorar no GitHub (@EnueLLL1)</span>
+                  <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
+                </a>
+              </div>
+
+              <div class="topology-box">
+                <div class="topology-meta">
+                  <span>Malha P2P Direta (iroh + rustls + Merkle-DAG)</span>
+                  <span>Binário Nativo Windows</span>
+                </div>
+                <svg class="topology-svg" viewBox="0 0 420 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado da arquitetura P2P nativa do Disrust">
+                  <path d="M 118 52 L 302 52" stroke="#68c296" stroke-width="1.6" class="flow-path" />
+                  <path d="M 302 116 L 118 116" stroke="#7ea896" stroke-width="1.6" class="flow-path" />
+                  <path d="M 118 84 L 302 84" stroke="#f26522" stroke-width="1.4" class="flow-path" />
+
+                  <circle r="3.6" fill="#68c296"><animateMotion dur="1.9s" repeatCount="indefinite" path="M 118 52 L 302 52" /></circle>
+                  <circle r="3.6" fill="#7ea896"><animateMotion dur="2.1s" repeatCount="indefinite" path="M 302 116 L 118 116" /></circle>
+                  <circle r="3.4" fill="#f26522"><animateMotion dur="1.6s" repeatCount="indefinite" path="M 118 84 L 302 84" /></circle>
+
+                  <rect x="14" y="26" width="104" height="116" rx="4" fill="#17211e" stroke="#7ea896" stroke-width="1.3" />
+                  <text x="66" y="54" text-anchor="middle" fill="#eaece8" font-size="10.5" font-weight="600" font-family="JetBrains Mono">Peer A</text>
+                  <text x="66" y="76" text-anchor="middle" fill="#68c296" font-size="8.5" font-family="JetBrains Mono">egui + wgpu</text>
+                  <text x="66" y="96" text-anchor="middle" fill="#9eb0a8" font-size="8.5" font-family="JetBrains Mono">WASAPI 1080p60</text>
+                  <text x="66" y="116" text-anchor="middle" fill="#7ea896" font-size="8.5" font-family="JetBrains Mono">redb + rustls</text>
+
+                  <rect x="160" y="65" width="100" height="38" rx="4" fill="#121816" stroke="#f26522" stroke-width="1.3" />
+                  <text x="210" y="82" text-anchor="middle" fill="#eaece8" font-size="9.5" font-weight="600" font-family="JetBrains Mono">iroh P2P</text>
+                  <text x="210" y="95" text-anchor="middle" fill="#9eb0a8" font-size="8" font-family="JetBrains Mono">Merkle-DAG</text>
+
+                  <rect x="302" y="26" width="104" height="116" rx="4" fill="#17211e" stroke="#7ea896" stroke-width="1.3" />
+                  <text x="354" y="54" text-anchor="middle" fill="#eaece8" font-size="10.5" font-weight="600" font-family="JetBrains Mono">Peer B</text>
+                  <text x="354" y="76" text-anchor="middle" fill="#68c296" font-size="8.5" font-family="JetBrains Mono">Voz + Tela</text>
+                  <text x="354" y="96" text-anchor="middle" fill="#9eb0a8" font-size="8.5" font-family="JetBrains Mono">redb Local</text>
+                  <text x="354" y="116" text-anchor="middle" fill="#7ea896" font-size="8.5" font-family="JetBrains Mono">Rust Puro</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="adr-section">
+              <div class="adr-grid">
+                <div class="adr-card">
+                  <div>
+                    <span class="adr-code">ADR-05 · RUNTIME DE DESKTOP &amp; MÍDIA</span>
+                    <h4 class="adr-title">Binário nativo Rust (egui/wgpu) vs. Electron/WebView</h4>
+                  </div>
+
+                  <div class="adr-block is-rejected">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+                      <span>Descartado</span>
+                    </span>
+                    <p>Embarcar Electron/Chromium ou WebView para renderizar a interface e intermediar fluxos de áudio e vídeo 1080p60 por pontes IPC.</p>
+                  </div>
+
+                  <div class="adr-block is-chosen">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
+                      <span>Escolhido</span>
+                    </span>
+                    <p>Binário nativo em Rust utilizando <code>eframe/egui</code> sobre <code>wgpu</code> e captura direta de áudio pelo subsistema WASAPI do Windows.</p>
+                  </div>
+
+                  <div class="adr-block is-impact">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                      <span>Impacto real</span>
+                    </span>
+                    <p>Elimina o peso de um navegador embarcado, mantém controle direto de CPU/GPU/RAM e reduz camadas entre captura e rede.</p>
+                  </div>
+                </div>
+
+                <div class="adr-card">
+                  <div>
+                    <span class="adr-code">ADR-06 · CRIPTOGRAFIA, REDE &amp; BUILD</span>
+                    <h4 class="adr-title">Pilha pura em Rust (rustls + iroh) vs. OpenSSL/CMake/aws-lc-sys</h4>
+                  </div>
+
+                  <div class="adr-block is-rejected">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+                      <span>Descartado</span>
+                    </span>
+                    <p>Depender de servidor centralizado de mídia e de bibliotecas nativas C/Assembly (<code>OpenSSL</code>, <code>CMake</code>, <code>NASM</code>, <code>aws-lc-sys</code>) no pipeline de build.</p>
+                  </div>
+
+                  <div class="adr-block is-chosen">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
+                      <span>Escolhido</span>
+                    </span>
+                    <p>Transporte P2P com <code>iroh</code>, TLS em Rust puro via <code>rustls</code> e persistência local embarcada em <code>redb</code> estruturada em Merkle-DAG.</p>
+                  </div>
+
+                  <div class="adr-block is-impact">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                      <span>Impacto real</span>
+                    </span>
+                    <p>Build enxuto e reproduzível no Windows sem toolchains C/C++ externas e operação peer-to-peer sem custo de servidor central.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ================================================================
+               PROJETO 4: TOKEN-SHREDDER-GLASS
+               ================================================================ -->
+          <article class="project-dossier">
+            <div class="project-top">
+              <div>
+                <div class="project-head-row">
+                  <div class="project-emblem" aria-hidden="true">
+                    <svg class="ico ico-xl"><use href="#icon-proj-shredder"></use></svg>
+                  </div>
+                  <div>
+                    <h3 class="project-title">token-shredder-glass</h3>
+                    <p class="project-subtitle">CLI Zero-Dependency de Compressão de Logs · Node.js · Hooks CLI</p>
+                  </div>
+                </div>
+
+                <p class="project-summary">
+                  Ferramenta CLI que intercepta saídas extensas de builds em Rust, Java e Node/TS para comprimir o contexto consumido por agentes de código, preservando os logs brutos completos arquivados localmente para auditoria.
+                </p>
+
+                <div class="verified-facts">
+                  <div class="fact-box">
+                    <span class="fact-key">Dependências npm</span>
+                    <span class="fact-val">0 pacotes</span>
+                  </div>
+                  <div class="fact-box">
+                    <span class="fact-key">Ecossistemas</span>
+                    <span class="fact-val">Rust · Java · Node/TS</span>
+                  </div>
+                  <div class="fact-box">
+                    <span class="fact-key">Auditoria</span>
+                    <span class="fact-val">Log bruto preservado</span>
+                  </div>
+                </div>
+
+                <a data-profile-link="github" href="https://github.com/EnueLLL1" target="_blank" rel="noopener noreferrer" class="repo-link">
+                  <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>Explorar no GitHub (@EnueLLL1)</span>
+                  <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
+                </a>
+              </div>
+
+              <div class="topology-box">
+                <div class="topology-meta">
+                  <span>Hook CLI -> Compressão + Arquivo Bruto Local</span>
+                  <span>Node.js Zero-Dependency</span>
+                </div>
+                <svg class="topology-svg" viewBox="0 0 420 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado do pipeline de compressão de logs do token-shredder-glass">
+                  <path d="M 114 85 L 164 85" stroke="#7ea896" stroke-width="1.6" class="flow-path" />
+                  <path d="M 264 85 C 290 85, 294 46, 314 46" stroke="#68c296" stroke-width="1.6" class="flow-path" />
+                  <path d="M 264 85 C 290 85, 294 124, 314 124" stroke="#f26522" stroke-width="1.6" class="flow-path" />
+
+                  <circle r="3.4" fill="#7ea896"><animateMotion dur="1.6s" repeatCount="indefinite" path="M 114 85 L 164 85" /></circle>
+                  <circle r="3.4" fill="#68c296"><animateMotion dur="1.8s" repeatCount="indefinite" path="M 264 85 C 290 85, 294 46, 314 46" /></circle>
+                  <circle r="3.4" fill="#f26522"><animateMotion dur="2s" repeatCount="indefinite" path="M 264 85 C 290 85, 294 124, 314 124" /></circle>
+
+                  <rect x="14" y="53" width="100" height="64" rx="4" fill="#17211e" stroke="#7ea896" stroke-width="1.2" />
+                  <text x="64" y="80" text-anchor="middle" fill="#eaece8" font-size="9.5" font-weight="600" font-family="JetBrains Mono">Hook CLI</text>
+                  <text x="64" y="98" text-anchor="middle" fill="#9eb0a8" font-size="8.2" font-family="JetBrains Mono">Rust / Java / TS</text>
+
+                  <rect x="164" y="49" width="100" height="72" rx="4" fill="#17211e" stroke="#eaece8" stroke-width="1.3" />
+                  <text x="214" y="80" text-anchor="middle" fill="#eaece8" font-size="9.5" font-weight="600" font-family="JetBrains Mono">Parser Nativo</text>
+                  <text x="214" y="99" text-anchor="middle" fill="#68c296" font-size="8.2" font-family="JetBrains Mono">0 deps npm</text>
+
+                  <rect x="314" y="24" width="94" height="44" rx="4" fill="#17211e" stroke="#68c296" stroke-width="1.2" />
+                  <text x="361" y="50" text-anchor="middle" fill="#eaece8" font-size="9" font-family="JetBrains Mono">Resumo Limpo</text>
+
+                  <rect x="314" y="102" width="94" height="44" rx="4" fill="#17211e" stroke="#f26522" stroke-width="1.2" />
+                  <text x="361" y="128" text-anchor="middle" fill="#eaece8" font-size="9" font-family="JetBrains Mono">Log Bruto Local</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="adr-section">
+              <div class="adr-grid">
+                <div class="adr-card">
+                  <div>
+                    <span class="adr-code">ADR-07 · SUPERFÍCIE DE DEPENDÊNCIAS</span>
+                    <h4 class="adr-title">Node.js padrão sem dependências vs. pacotes pesados no npm</h4>
+                  </div>
+
+                  <div class="adr-block is-rejected">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+                      <span>Descartado</span>
+                    </span>
+                    <p>Instalar bibliotecas externas de CLI e parsing no npm que aumentam o tempo de inicialização e adicionam árvore extensa de manutenção.</p>
+                  </div>
+
+                  <div class="adr-block is-chosen">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
+                      <span>Escolhido</span>
+                    </span>
+                    <p>Implementação integral utilizando apenas a biblioteca padrão do Node.js, mantendo zero dependências externas em produção.</p>
+                  </div>
+
+                  <div class="adr-block is-impact">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                      <span>Impacto real</span>
+                    </span>
+                    <p>Instalação imediata, execução leve nos hooks de terminal e ausência de vulnerabilidades transitivas de terceiros.</p>
+                  </div>
+                </div>
+
+                <div class="adr-card">
+                  <div>
+                    <span class="adr-code">ADR-08 · COMPRESSÃO SEM PERDA DE RASTREABILIDADE</span>
+                    <h4 class="adr-title">Compressão com arquivamento local integral vs. descartar logs</h4>
+                  </div>
+
+                  <div class="adr-block is-rejected">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+                      <span>Descartado</span>
+                    </span>
+                    <p>Truncar ou descartar linhas verbosas dos logs de build, arriscando perder detalhes críticos de stack traces durante a depuração.</p>
+                  </div>
+
+                  <div class="adr-block is-chosen">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
+                      <span>Escolhido</span>
+                    </span>
+                    <p>Comprimir o resumo entregue ao fluxo de trabalho enquanto grava automaticamente o log bruto completo em disco local.</p>
+                  </div>
+
+                  <div class="adr-block is-impact">
+                    <span class="adr-label">
+                      <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                      <span>Impacto real</span>
+                    </span>
+                    <p>Reduz ruído na saída de builds em Rust, Java e Node/TS preservando rastreabilidade total sempre que for necessário inspecionar o erro original.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CONSOLE INTERATIVO / API EXPLORER COM CANVAS SECUNDÁRIO
+         ====================================================================== -->
+    <section id="console" class="console-section" aria-label="Console interativo da API">
+      <canvas id="consoleFxCanvas" class="fx-canvas-layer" aria-hidden="true"></canvas>
+      <div class="console-mask" aria-hidden="true"></div>
+
+      <div class="container console-inner">
+        <h2 class="section-heading">Console Interativo &amp; API Explorer</h2>
+        <p class="section-intro">
+          Explore os dados do perfil via endpoints simulados ou digite comandos como <code>help</code>, <code>cv</code>, <code>email</code>, <code>github</code>, <code>linkedin</code>, <code>fx</code>, <code>theme</code>, <code>icons</code> ou <code>clear</code>.
+        </p>
+
+        <div class="console-shell" role="region" aria-label="Terminal interativo">
+          <div class="console-header">
+            <div class="console-host">
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-terminal"></use></svg>
+              <span>emanuel@api-explorer: ~</span>
+            </div>
+
+            <div class="console-routes" role="group" aria-label="Rotas disponíveis">
+              <button type="button" class="route-btn" data-route="GET /v1/health">
+                <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                <span class="route-method">GET</span>/v1/health
+              </button>
+              <button type="button" class="route-btn" data-route="GET /v1/profile">
+                <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                <span class="route-method">GET</span>/v1/profile
+              </button>
+              <button type="button" class="route-btn" data-route="GET /v1/stack">
+                <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                <span class="route-method">GET</span>/v1/stack
+              </button>
+              <button type="button" class="route-btn" data-route="GET /v1/projects">
+                <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                <span class="route-method">GET</span>/v1/projects
+              </button>
+              <button type="button" class="route-btn" data-route="GET /v1/contact">
+                <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                <span class="route-method">GET</span>/v1/contact
+              </button>
+            </div>
+          </div>
+
+          <div id="consoleOutput" class="console-output" aria-live="polite">
+            <div class="skeleton-line" style="width:55%"></div>
+            <div class="skeleton-line" style="width:82%"></div>
+            <div class="skeleton-line" style="width:68%"></div>
+          </div>
+
+          <form id="consoleForm" class="console-form" autocomplete="off">
+            <label for="consoleInput" class="console-prompt-label">emanuel@api:~$</label>
+            <input
+              id="consoleInput"
+              class="console-input"
+              type="text"
+              placeholder="help, /v1/profile, cv, email, github, linkedin, fx, theme, icons, clear"
+              aria-label="Digite um comando no console"
+            />
+            <button type="submit" class="console-run-btn">Executar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       RODAPÉ EM 5 FAIXAS CROMÁTICAS ESCALONADAS
+       ======================================================================== -->
+  <footer class="stepped-footer" aria-label="Ações rápidas e contatos">
+    <a data-profile-link="github" href="https://github.com/EnueLLL1" target="_blank" rel="noopener noreferrer" class="footer-band band-1">
+      <span class="footer-band-inner">
+        <span class="footer-band-label">
+          <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-github"></use></svg>
+          <span>GitHub (@EnueLLL1)</span>
+        </span>
+        <span class="footer-band-action">
+          <span>Abrir repositórios</span>
+          <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
+        </span>
+      </span>
+    </a>
+
+    <a data-profile-link="linkedin" href="https://www.linkedin.com/in/emanuel-gomes-bispo" target="_blank" rel="noopener noreferrer" class="footer-band band-2">
+      <span class="footer-band-inner">
+        <span class="footer-band-label">
+          <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+          <span>LinkedIn (Emanuel Gomes Bispo)</span>
+        </span>
+        <span class="footer-band-action">
+          <span>Acessar perfil</span>
+          <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
+        </span>
+      </span>
+    </a>
+
+    <button id="footerCopyEmailBtn" type="button" class="footer-band band-3">
+      <span class="footer-band-inner">
+        <span class="footer-band-label">
+          <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-mail"></use></svg>
+          <span id="footerEmailLabel">Copiar E-mail (eg121745@gmail.com)</span>
+        </span>
+        <span class="footer-band-action">
+          <span>Copiar com 1 clique</span>
+          <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-copy"></use></svg>
+        </span>
+      </span>
+    </button>
+
+    <button id="footerCvBtn" type="button" class="footer-band band-4">
+      <span class="footer-band-inner">
+        <span class="footer-band-label">
+          <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-file-pdf"></use></svg>
+          <span>Baixar Currículo (PDF / Impressão A4)</span>
+        </span>
+        <span class="footer-band-action">
+          <span>Abrir / Baixar CV</span>
+          <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+        </span>
+      </span>
+    </button>
+
+    <button id="footerIconSpecBtn" type="button" class="footer-band band-5" aria-haspopup="dialog" aria-controls="iconSpecModal">
+      <span class="footer-band-inner">
+        <span class="footer-band-label">
+          <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-icons-grid"></use></svg>
+          <span>Spec de Ícones (draw-icons) · Emanuel Gomes Bispo · UNEB</span>
+        </span>
+        <span class="footer-band-action">
+          <span>Inspecionar SVGs</span>
+          <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+        </span>
+      </span>
+    </button>
+  </footer>
+
+  <!-- ========================================================================
+       MODAL 1: CURRÍCULO PRONTO PARA IMPRESSÃO / SALVAR EM PDF (A4)
+       ======================================================================== -->
+  <div id="cvModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-toolbar">
+        <div id="cvModalTitle" class="modal-toolbar-title">
+          <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-file-pdf"></use></svg>
+          <span>Currículo — Formato A4 para Impressão / PDF</span>
+        </div>
+        <div class="modal-toolbar-actions">
+          <button id="cvPrintBtn" type="button" class="btn-primary" style="padding:0.5rem 0.9rem; font-size:0.8rem;">
+            <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-file-pdf"></use></svg>
+            <span>Imprimir / Salvar PDF</span>
+          </button>
+          <button id="cvCloseBtn" type="button" class="btn-secondary" style="padding:0.48rem 0.8rem; font-size:0.78rem;">
+            <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+            <span>Fechar</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="cv-host-notice">
+          <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-terminal"></use></svg>
+          <div>
+            O arquivo <code>assets/curriculo-emanuel-gomes-bispo.pdf</code> ainda não foi encontrado neste ambiente. Você já pode salvar esta versão pronta em PDF clicando em <strong>Imprimir / Salvar PDF</strong> ou hospedar seu PDF definitivo nesse caminho no repositório do GitHub Pages.
+          </div>
+        </div>
+
+        <article class="cv-document">
+          <header class="cv-header">
+            <h2 class="cv-name" data-cv-field="name">Emanuel Gomes Bispo</h2>
+            <p class="cv-role">Graduando em Engenharia de Software (UNEB · CRA 8,0) · Desenvolvedor Back-end (Estágio / Júnior)</p>
+            <div class="cv-contacts">
+              <span>Aramari, BA (Disponível para Estágio Remoto)</span>
+              <span>(75) 99155-4006</span>
+              <span data-cv-field="email">emanuel.gomes.bispo18@gmail.com</span>
+              <span data-cv-field="github">github.com/EnueLLL1</span>
+              <span data-cv-field="linkedin">linkedin.com/in/emanuel-gomes-bispo</span>
+            </div>
+          </header>
+
+          <section class="cv-block">
+            <h3>RESUMO</h3>
+            <p>
+              Graduando em Engenharia de Software pela UNEB (50% do curso concluído, média geral 8,0), com foco em desenvolvimento Back-End com Java e Spring Boot e experiência prática em aplicações Full-Stack com React, APIs REST e bancos relacionais (PostgreSQL/MySQL). Cerca de 2 anos de vivência profissional em rotinas administrativas e atendimento interno, aliando organização, autonomia e trabalho colaborativo com Git/GitHub. Busco estágio remoto ou meio período em desenvolvimento de software (Back-End, Full-Stack ou Qualidade/Testes).
+            </p>
+          </section>
+
+          <section class="cv-block">
+            <h3>FORMAÇÃO ACADÊMICA</h3>
+            <ul>
+              <li><strong>Bacharelado em Engenharia de Software</strong> — Universidade do Estado da Bahia (UNEB), Campus II, Alagoinhas - BA (2024 – dez. 2028 previsto · 1.620h / 3.260h concluídas · CRA 8,0).</li>
+              <li><strong>Destaques acadêmicos:</strong> Aplicações Orientadas a Objetos (10,0), DevOps (10,0), Análise de Dados (10,0), Desenvolvimento Web Front-End (9,3) e Back-End (9,1), Arquitetura de Software e Padrões de Projeto (9,1), Banco de Dados (8,5).</li>
+            </ul>
+          </section>
+
+          <section class="cv-block">
+            <h3>EXPERIÊNCIA PROFISSIONAL</h3>
+            <ul>
+              <li><strong>Auxiliar Administrativo — Escola Municipal José Braz</strong> (Aramari, BA · Jun. 2024 – Atual): execução de rotinas administrativas e suporte operacional diário, organização documental, controle de registros, cumprimento rigoroso de prazos e colaboração com coordenação e docentes.</li>
+            </ul>
+          </section>
+
+          <section class="cv-block">
+            <h3>COMPETÊNCIAS TÉCNICAS</h3>
+            <ul>
+              <li><strong>Back-end &amp; Bancos de Dados:</strong> Java (17/21), Spring Boot, Spring Data JPA, APIs REST, Bean Validation, Swagger/OpenAPI, POO, MVC, Maven, PostgreSQL, MySQL, H2, SQL, Supabase.</li>
+              <li><strong>Qualidade, Infra &amp; Front-end:</strong> JUnit 5, Mockito, MockMvc, Vitest, React Testing Library, GitHub Actions (CI), Docker &amp; Docker Compose, Git, GitHub, Postman, Linux (básico), JavaScript, React, Tailwind CSS, Vite.</li>
+              <li><strong>Sistemas, Redes &amp; Concorrência:</strong> Rust (edition 2021), Sockets TCP, Java RMI, Multithreading, Computação Distribuída (MPJ/MPI, OpenCL), Protocolos P2P (iroh), Persistência Embarcada (redb), rustls, WASAPI.</li>
+            </ul>
+          </section>
+
+          <section class="cv-block">
+            <h3>PROJETOS SELECIONADOS</h3>
+            <ul>
+              <li><strong>Biblioteca Spring (github.com/EnueLLL1/biblioteca-spring · 2025–2026):</strong> API RESTful com Java 21, Spring Boot, Spring Data JPA e PostgreSQL (DTOs com Bean Validation, tratamento global de exceções, Swagger/OpenAPI) integrada a React/Vite/Tailwind, testes (JUnit 5, Mockito, MockMvc, Vitest), Docker Compose e CI no GitHub Actions.</li>
+              <li><strong>BodySync &amp; Merkatus (Java · Spring Boot · PostgreSQL/MySQL · 2026):</strong> Sistemas back-end RESTful em equipe com modelagem relacional (1:N, N:N), validações, tratamento centralizado de exceções, Git Flow, Pull Requests, code review e Postman.</li>
+              <li><strong>AV3 — Distributed Image Engine (Java 21 · RMI · TCP · MPJ/MPI · OpenCL · JUnit):</strong> Motor distribuído de processamento de imagens com 4 estratégias de execução intercambiáveis e suíte de 29 testes automatizados em JUnit.</li>
+              <li><strong>Disrust v1 (Rust · iroh · redb · rustls · WASAPI · egui/wgpu):</strong> Cliente P2P nativo para voz, transmissão de tela 1080p60 e chat persistente com Merkle-DAG em redb, sem servidor central e sem dependências CMake/NASM/aws-lc-sys.</li>
+              <li><strong>Portal Vestibular UNEB (vest-uneb.vercel.app · 2026) &amp; token-shredder-glass (Node.js):</strong> Plataforma educacional em produção integrada ao Supabase e CLI zero-dependency para compressão de logs de build.</li>
+            </ul>
+          </section>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 2: SPEC DE ÍCONES (DRAW-ICONS)
+       ======================================================================== -->
+  <div id="iconSpecModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="iconSpecTitle">
+    <div class="modal-dialog">
+      <div class="modal-toolbar">
+        <div id="iconSpecTitle" class="modal-toolbar-title">
+          <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-icons-grid"></use></svg>
+          <span>Spec de Ícones — Sistema draw-icons</span>
+        </div>
+        <div class="modal-toolbar-actions">
+          <button id="specThemeBtn" type="button" class="btn-secondary" style="padding:0.46rem 0.78rem; font-size:0.76rem;">
+            <svg id="specThemeIcon" class="ico ico-xs" aria-hidden="true"><use href="#icon-moon"></use></svg>
+            <span id="specThemeText">Alternar Tema</span>
+          </button>
+          <button id="iconSpecCloseBtn" type="button" class="btn-secondary" style="padding:0.46rem 0.78rem; font-size:0.76rem;">
+            <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
+            <span>Fechar</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="spec-meta-row">
+          <span class="spec-chip">Grade rígida 24×24</span>
+          <span class="spec-chip">Traço 1.65px square/miter</span>
+          <span class="spec-chip">Chanfros 45°</span>
+          <span class="spec-chip">Duotone var(--icon-fill)</span>
+          <span class="spec-chip">Sinal #f26522</span>
+        </div>
+        <div id="iconSpecGrid" class="spec-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Região de Toasts discretos -->
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ========================================================================
+       SCRIPT ÚNICO — CONFIGURAÇÃO CENTRALIZADA + CANVAS DUAL + CONSOLE + MODAIS
+       ======================================================================== -->
+  <script src="./js/data.js" defer></script>
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
