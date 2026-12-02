@@ -5,6 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Emanuel Gomes Bispo (@EnueLLL1) · Engenharia Back-end & Sistemas</title>
   <meta name="description" content="Portfólio de Engenharia de Software Back-end de Emanuel Gomes Bispo (@EnueLLL1), estudante da UNEB (Campus II, Alagoinhas - BA). Java 21, Spring Boot, SQL, Rust e Sistemas Distribuídos." />
+  <meta name="theme-color" content="#263a33" />
+
+  <!-- Open Graph / WhatsApp / LinkedIn / Discord -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://enuelll1.github.io/" />
+  <meta property="og:title" content="Emanuel Gomes Bispo (@EnueLLL1) · Engenharia Back-end & Sistemas" />
+  <meta property="og:description" content="Portfólio de Engenharia de Software Back-end (UNEB). Java 21, Spring Boot, PostgreSQL, Rust, Sistemas Distribuídos e 8 ADRs documentados." />
+  <meta property="og:image" content="https://enuelll1.github.io/assets/og-banner.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Emanuel Gomes Bispo (@EnueLLL1) · Engenharia Back-end & Sistemas" />
+  <meta name="twitter:description" content="Portfólio de Engenharia de Software Back-end (UNEB). Java 21, Spring Boot, PostgreSQL, Rust, Sistemas Distribuídos e 8 ADRs documentados." />
+  <meta name="twitter:image" content="https://enuelll1.github.io/assets/og-banner.jpg" />
 
   <!-- Tipografia editorial e técnica: Newsreader (títulos), Inter (leitura) e JetBrains Mono (terminal/metadados) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -286,7 +303,7 @@
 
             <button id="heroCopyEmailBtn" type="button" class="btn-secondary btn-email">
               <svg id="heroCopyEmailIcon" class="ico ico-sm" aria-hidden="true"><use href="#icon-copy"></use></svg>
-              <span id="heroCopyEmailText">eg121745@gmail.com</span>
+              <span id="heroCopyEmailText">emanuel.gomes.bispo18@gmail.com</span>
             </button>
 
             <a data-profile-link="github" href="https://github.com/EnueLLL1" target="_blank" rel="noopener noreferrer" class="btn-secondary">
@@ -356,11 +373,15 @@
             <ul class="skill-list">
               <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>Java 21</li>
               <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>Spring Boot</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-database"></use></svg>Spring Data JPA</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-database"></use></svg>PostgreSQL / MySQL</li>
               <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>APIs REST</li>
-              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-database"></use></svg>SQL &amp; Relacional</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>Swagger / OpenAPI</li>
               <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-layers"></use></svg>Camadas (C/S/R)</li>
-              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>Testes JUnit</li>
-              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-github"></use></svg>Git / GitHub</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>JUnit 5</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-check"></use></svg>Mockito &amp; MockMvc</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-layers"></use></svg>Docker / Docker Compose</li>
+              <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-github"></use></svg>GitHub Actions (CI)</li>
               <li class="skill-item"><svg class="ico ico-xs" aria-hidden="true"><use href="#icon-terminal"></use></svg>Node.js</li>
             </ul>
           </article>
@@ -403,7 +424,7 @@
         <div class="projects-stack">
 
           <!-- ================================================================
-               PROJETO 1: ERP-JAVA & MERKATUS (DESTAQUE CORPORATIVO)
+               PROJETO 1: BIBLIOTECA SPRING & SISTEMAS REST (BODYSYNC / MERKATUS)
                ================================================================ -->
           <article class="project-dossier">
             <div class="project-top">
@@ -413,27 +434,27 @@
                     <svg class="ico ico-xl"><use href="#icon-proj-erp"></use></svg>
                   </div>
                   <div>
-                    <h3 class="project-title">erp-java &amp; merkatus</h3>
-                    <p class="project-subtitle">Back-end Corporativo &amp; APIs REST · Java 21 · Spring Boot · SQL</p>
+                    <h3 class="project-title">Biblioteca Spring &amp; Sistemas REST (BodySync / Merkatus)</h3>
+                    <p class="project-subtitle">Back-end Corporativo · Java 21 · Spring Boot · JPA · PostgreSQL · Docker · CI</p>
                   </div>
                 </div>
 
                 <p class="project-summary">
-                  Sistemas back-end colaborativos focados em modelagem de domínio comercial, separação clara em camadas (Controller, Service e Repository), endpoints REST padronizados, integridade transacional em banco relacional e organização voltada à manutenção em equipe.
+                  API RESTful completa em Java 21 e Spring Boot com Spring Data JPA e PostgreSQL, DTOs validados com Bean Validation, tratamento global de exceções, documentação Swagger/OpenAPI, testes automatizados (JUnit 5, Mockito e MockMvc), Docker Compose e pipeline CI no GitHub Actions — padrão arquitetural replicado nos sistemas colaborativos BodySync e Merkatus.
                 </p>
 
                 <div class="verified-facts">
                   <div class="fact-box">
                     <span class="fact-key">Stack</span>
-                    <span class="fact-val">Java 21 + Spring Boot</span>
+                    <span class="fact-val">Java 21 · Spring · JPA · PG</span>
                   </div>
                   <div class="fact-box">
-                    <span class="fact-key">Arquitetura</span>
-                    <span class="fact-val">Camadas + REST</span>
+                    <span class="fact-key">Qualidade</span>
+                    <span class="fact-val">JUnit 5 · Mockito · MockMvc</span>
                   </div>
                   <div class="fact-box">
-                    <span class="fact-key">Dados</span>
-                    <span class="fact-val">Modelagem Relacional SQL</span>
+                    <span class="fact-key">Entrega</span>
+                    <span class="fact-val">Swagger · Docker · CI</span>
                   </div>
                 </div>
 
@@ -446,10 +467,10 @@
 
               <div class="topology-box">
                 <div class="topology-meta">
-                  <span>Fluxo em Camadas (REST -> Domínio -> SQL)</span>
-                  <span>Spring Boot + Java 21</span>
+                  <span>Fluxo em Camadas (REST + DTO -> Service -> JPA/PostgreSQL)</span>
+                  <span>Spring Boot + Docker + CI</span>
                 </div>
-                <svg class="topology-svg" viewBox="0 0 420 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado da arquitetura em camadas de erp-java e merkatus">
+                <svg class="topology-svg" viewBox="0 0 420 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado da arquitetura em camadas do Biblioteca Spring e sistemas REST">
                   <path d="M 106 82 L 154 82" stroke="#7ea896" stroke-width="1.6" class="flow-path" />
                   <path d="M 256 82 L 304 82" stroke="#f26522" stroke-width="1.6" class="flow-path" />
 
@@ -458,15 +479,15 @@
 
                   <rect x="12" y="46" width="94" height="72" rx="4" fill="#17211e" stroke="#7ea896" stroke-width="1.2" />
                   <text x="59" y="76" text-anchor="middle" fill="#eaece8" font-size="9.5" font-weight="600" font-family="JetBrains Mono">Controller</text>
-                  <text x="59" y="95" text-anchor="middle" fill="#9eb0a8" font-size="8" font-family="JetBrains Mono">Endpoints REST</text>
+                  <text x="59" y="95" text-anchor="middle" fill="#9eb0a8" font-size="8" font-family="JetBrains Mono">DTO + OpenAPI</text>
 
                   <rect x="154" y="40" width="102" height="84" rx="4" fill="#17211e" stroke="#eaece8" stroke-width="1.3" />
                   <text x="205" y="74" text-anchor="middle" fill="#eaece8" font-size="10" font-weight="600" font-family="JetBrains Mono">Service</text>
-                  <text x="205" y="93" text-anchor="middle" fill="#68c296" font-size="8" font-family="JetBrains Mono">Regras de Domínio</text>
+                  <text x="205" y="93" text-anchor="middle" fill="#68c296" font-size="8" font-family="JetBrains Mono">Domínio + Tests</text>
 
                   <rect x="304" y="46" width="104" height="72" rx="4" fill="#17211e" stroke="#f26522" stroke-width="1.3" />
-                  <text x="356" y="76" text-anchor="middle" fill="#eaece8" font-size="9.5" font-weight="600" font-family="JetBrains Mono">Repository</text>
-                  <text x="356" y="95" text-anchor="middle" fill="#68c296" font-size="8" font-family="JetBrains Mono">SQL Relacional</text>
+                  <text x="356" y="76" text-anchor="middle" fill="#eaece8" font-size="9.5" font-weight="600" font-family="JetBrains Mono">JPA / Repo</text>
+                  <text x="356" y="95" text-anchor="middle" fill="#68c296" font-size="8" font-family="JetBrains Mono">PostgreSQL</text>
                 </svg>
               </div>
             </div>
@@ -475,8 +496,8 @@
               <div class="adr-grid">
                 <div class="adr-card">
                   <div>
-                    <span class="adr-code">ADR-01 · ISOLAMENTO DE REGRAS DE NEGÓCIO</span>
-                    <h4 class="adr-title">Camada de Serviço dedicada vs. lógica acoplada aos controllers</h4>
+                    <span class="adr-code">ADR-01 · ISOLAMENTO DE REGRAS &amp; CONTRATOS DTO</span>
+                    <h4 class="adr-title">DTOs com Bean Validation e Global Exception Handler vs. entidades expostas</h4>
                   </div>
 
                   <div class="adr-block is-rejected">
@@ -484,7 +505,7 @@
                       <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
                       <span>Descartado</span>
                     </span>
-                    <p>Concentrar validações de domínio, cálculos comerciais e chamadas diretas ao banco dentro dos controllers HTTP.</p>
+                    <p>Expor entidades JPA diretamente nos endpoints HTTP e concentrar validações e tratamento de erros espalhados nos controllers.</p>
                   </div>
 
                   <div class="adr-block is-chosen">
@@ -492,7 +513,7 @@
                       <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
                       <span>Escolhido</span>
                     </span>
-                    <p>Separação explícita em camadas (Controller, Service e Repository), deixando a camada HTTP restrita à entrada, validação de contrato e resposta.</p>
+                    <p>Separação em camadas (Controller, Service e Spring Data JPA) com DTOs validados via Bean Validation, tratamento global de exceções e documentação Swagger/OpenAPI.</p>
                   </div>
 
                   <div class="adr-block is-impact">
@@ -500,14 +521,14 @@
                       <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
                       <span>Impacto real</span>
                     </span>
-                    <p>Regras de negócio testáveis de forma independente da camada web e código mais legível para evolução paralela em equipe.</p>
+                    <p>Contratos REST previsíveis, respostas de erro padronizadas e regras de negócio testáveis isoladamente com JUnit 5, Mockito e MockMvc.</p>
                   </div>
                 </div>
 
                 <div class="adr-card">
                   <div>
-                    <span class="adr-code">ADR-02 · CONTRATOS REST &amp; PERSISTÊNCIA</span>
-                    <h4 class="adr-title">Contratos REST e repositório estruturado vs. consultas ad-hoc</h4>
+                    <span class="adr-code">ADR-02 · PERSISTÊNCIA, AMBIENTE &amp; CI</span>
+                    <h4 class="adr-title">PostgreSQL + Docker Compose + GitHub Actions vs. setup manual local</h4>
                   </div>
 
                   <div class="adr-block is-rejected">
@@ -515,7 +536,7 @@
                       <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-x-mark"></use></svg>
                       <span>Descartado</span>
                     </span>
-                    <p>Consultas SQL espalhadas sem padronização e exposição direta das entidades internas do banco nos payloads da API.</p>
+                    <p>Configurar banco relacional manualmente em cada máquina da equipe e validar alterações apenas executando testes pontuais localmente.</p>
                   </div>
 
                   <div class="adr-block is-chosen">
@@ -523,7 +544,7 @@
                       <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-check"></use></svg>
                       <span>Escolhido</span>
                     </span>
-                    <p>Endpoints REST padronizados apoiados por camada de repositório estruturada e modelagem relacional com integridade transacional.</p>
+                    <p>Orquestração do PostgreSQL e da aplicação com Docker Compose somada a pipeline de CI no GitHub Actions rodando a suíte de testes a cada push e PR.</p>
                   </div>
 
                   <div class="adr-block is-impact">
@@ -531,7 +552,7 @@
                       <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
                       <span>Impacto real</span>
                     </span>
-                    <p>Operações comerciais consistentes no banco relacional e contratos de API previsíveis para qualquer cliente front-end ou integrador.</p>
+                    <p>Ambiente reproduzível em minutos para qualquer desenvolvedor e detecção automática de regressões antes de mesclar código.</p>
                   </div>
                 </div>
               </div>
@@ -573,9 +594,9 @@
                   </div>
                 </div>
 
-                <a data-profile-link="github" href="https://github.com/EnueLLL1" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <a href="https://github.com/EnueLLL1/AV3---PHOTO-SHOP" target="_blank" rel="noopener noreferrer" class="repo-link">
                   <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-github"></use></svg>
-                  <span>Explorar no GitHub (@EnueLLL1)</span>
+                  <span>Explorar AV3 no GitHub</span>
                   <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
                 </a>
               </div>
@@ -718,11 +739,10 @@
                   </div>
                 </div>
 
-                <a data-profile-link="github" href="https://github.com/EnueLLL1" target="_blank" rel="noopener noreferrer" class="repo-link">
-                  <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-github"></use></svg>
-                  <span>Explorar no GitHub (@EnueLLL1)</span>
-                  <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
-                </a>
+                <span class="repo-link is-private">
+                  <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-terminal"></use></svg>
+                  <span>Repositório privado · arquitetura documentada abaixo</span>
+                </span>
               </div>
 
               <div class="topology-box">
@@ -860,11 +880,10 @@
                   </div>
                 </div>
 
-                <a data-profile-link="github" href="https://github.com/EnueLLL1" target="_blank" rel="noopener noreferrer" class="repo-link">
-                  <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-github"></use></svg>
-                  <span>Explorar no GitHub (@EnueLLL1)</span>
-                  <svg class="ico ico-xs" aria-hidden="true"><use href="#icon-external-link"></use></svg>
-                </a>
+                <span class="repo-link is-private">
+                  <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-terminal"></use></svg>
+                  <span>Repositório privado · arquitetura documentada abaixo</span>
+                </span>
               </div>
 
               <div class="topology-box">
@@ -1020,11 +1039,19 @@
           </div>
 
           <form id="consoleForm" class="console-form" autocomplete="off">
-            <label for="consoleInput" class="console-prompt-label">emanuel@api:~$</label>
+            <label for="terminal-cmd" class="console-prompt-label">emanuel@api:~$</label>
             <input
-              id="consoleInput"
+              id="terminal-cmd"
+              name="terminal-cmd"
               class="console-input"
               type="text"
+              autocomplete="off"
+              spellcheck="false"
+              autocorrect="off"
+              autocapitalize="off"
+              data-lpignore="true"
+              data-1p-ignore
+              data-form-type="other"
               placeholder="help, /v1/profile, cv, email, github, linkedin, fx, theme, icons, clear"
               aria-label="Digite um comando no console"
             />
@@ -1069,7 +1096,7 @@
       <span class="footer-band-inner">
         <span class="footer-band-label">
           <svg class="ico ico-sm" aria-hidden="true"><use href="#icon-mail"></use></svg>
-          <span id="footerEmailLabel">Copiar E-mail (eg121745@gmail.com)</span>
+          <span id="footerEmailLabel">Copiar E-mail (emanuel.gomes.bispo18@gmail.com)</span>
         </span>
         <span class="footer-band-action">
           <span>Copiar com 1 clique</span>
@@ -1141,7 +1168,6 @@
             <p class="cv-role">Graduando em Engenharia de Software (UNEB · CRA 8,0) · Desenvolvedor Back-end (Estágio / Júnior)</p>
             <div class="cv-contacts">
               <span>Aramari, BA (Disponível para Estágio Remoto)</span>
-              <span>(75) 99155-4006</span>
               <span data-cv-field="email">emanuel.gomes.bispo18@gmail.com</span>
               <span data-cv-field="github">github.com/EnueLLL1</span>
               <span data-cv-field="linkedin">linkedin.com/in/emanuel-gomes-bispo</span>

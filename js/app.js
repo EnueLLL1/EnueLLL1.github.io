@@ -514,7 +514,7 @@
      ====================================================================== */
   const consoleOutput = document.getElementById('consoleOutput');
   const consoleForm = document.getElementById('consoleForm');
-  const consoleInput = document.getElementById('consoleInput');
+  const consoleInput = document.getElementById('terminal-cmd');
   const routeBtns = document.querySelectorAll('.route-btn');
   const spinnerFrames = ['⠋', '⠙', '⠹', '⠸', '⠼', '⠴', '⠦', '⠧', '⠇', '⠏'];
   const MAX_CONSOLE_ENTRIES = 6;

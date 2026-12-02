@@ -7,9 +7,7 @@
   const PROFILE = {
     name: 'Emanuel Gomes Bispo',
     handle: '@EnueLLL1',
-    // E-mail principal do currículo 2026 (altere aqui se preferir eg121745@gmail.com):
     email: 'emanuel.gomes.bispo18@gmail.com',
-    phone: '(75) 99155-4006',
     location: 'Aramari / Alagoinhas, BA',
     github: 'https://github.com/EnueLLL1',
     linkedin: 'https://www.linkedin.com/in/emanuel-gomes-bispo',
@@ -22,12 +20,12 @@
   };
 
   const BOOT_LINES = [
-    '<span class="boot-step">[init]</span> perfil: ' + PROFILE.name + ' (' + PROFILE.handle + ' · UNEB)',
-    '<span class="boot-step">[svc 1/4]</span> <span class="boot-svc">erp-java-api</span> · Java 21 + Spring Boot + SQL <span class="boot-ok">[READY]</span>',
-    '<span class="boot-step">[svc 2/4]</span> <span class="boot-svc">av3-engine</span> · 4 motores + RMI/TCP + 29 JUnit <span class="boot-ok">[READY]</span>',
-    '<span class="boot-step">[svc 3/4]</span> <span class="boot-svc">disrust-p2p</span> · Rust + iroh + redb + WASAPI <span class="boot-ok">[READY]</span>',
-    '<span class="boot-step">[svc 4/4]</span> <span class="boot-svc">token-shredder</span> · Node.js zero-dependency CLI <span class="boot-ok">[READY]</span>',
-    '<span class="boot-step">[status]</span> <span class="boot-hi">DISPONÍVEL</span> · Estágio / Back-end Júnior<span class="cursor-block" aria-hidden="true"></span>'
+    '<span><span class="boot-step">[init]</span> perfil: ' + PROFILE.name + ' (' + PROFILE.handle + ' · UNEB)</span>',
+    '<span><span class="boot-step">[svc 1/4]</span> <span class="boot-svc">biblioteca-spring</span> · Java 21 · Spring · JPA · PG</span><span class="boot-ok">[READY]</span>',
+    '<span><span class="boot-step">[svc 2/4]</span> <span class="boot-svc">av3-engine</span> · 4 motores · RMI/TCP · 29 JUnit</span><span class="boot-ok">[READY]</span>',
+    '<span><span class="boot-step">[svc 3/4]</span> <span class="boot-svc">disrust-p2p</span> · Rust · iroh · redb · WASAPI</span><span class="boot-ok">[READY]</span>',
+    '<span><span class="boot-step">[svc 4/4]</span> <span class="boot-svc">token-shredder</span> · Node.js zero-dep CLI</span><span class="boot-ok">[READY]</span>',
+    '<span><span class="boot-step">[status]</span> <span class="boot-hi">DISPONÍVEL</span> · Estágio / Back-end Júnior<span class="cursor-block" aria-hidden="true"></span></span>'
   ];
 
   const API_ROUTES = {
@@ -37,7 +35,7 @@
       payload: {
         status: 'online',
         disponibilidade: PROFILE.availability,
-        servicos_documentados: ['erp-java-api', 'av3-engine', 'disrust-p2p', 'token-shredder'],
+        servicos_documentados: ['biblioteca-spring', 'av3-engine', 'disrust-p2p', 'token-shredder'],
         adrs_publicados: 8
       }
     },
@@ -59,8 +57,10 @@
       ok: true,
       payload: {
         backend_corporativo_web: [
-          'Java 21', 'Spring Boot', 'APIs REST', 'Modelagem SQL & Bancos Relacionais',
-          'Arquitetura em Camadas', 'Testes Automatizados (JUnit)', 'Git/GitHub', 'Node.js'
+          'Java 21', 'Spring Boot', 'Spring Data JPA', 'PostgreSQL / MySQL',
+          'APIs REST', 'Swagger / OpenAPI', 'Arquitetura em Camadas (C/S/R)',
+          'JUnit 5', 'Mockito & MockMvc', 'Docker / Docker Compose',
+          'GitHub Actions (CI)', 'Node.js'
         ],
         sistemas_redes_concorrencia: [
           'Rust (edition 2021)', 'Sockets TCP', 'Java RMI', 'Multithreading',
@@ -73,24 +73,27 @@
       ok: true,
       payload: [
         {
-          nome: 'Biblioteca Spring · erp-java & merkatus',
+          nome: 'Biblioteca Spring & Sistemas REST (BodySync / Merkatus)',
           foco: 'Back-end Corporativo & APIs REST',
           repositorio: 'https://github.com/EnueLLL1/biblioteca-spring',
-          fatos: ['Java 21 + Spring Boot + PostgreSQL', 'Arquitetura em Camadas + REST + Swagger/OpenAPI', 'JUnit 5 + Mockito + Docker Compose + GitHub Actions']
+          fatos: ['Java 21 + Spring Boot + Spring Data JPA + PostgreSQL', 'DTOs + Bean Validation + Global Exception Handler + Swagger/OpenAPI', 'JUnit 5 + Mockito + MockMvc + Docker Compose + GitHub Actions']
         },
         {
           nome: 'AV3 — Distributed Image Engine',
           foco: 'Processamento Distribuído & Testes',
+          repositorio: 'https://github.com/EnueLLL1/AV3---PHOTO-SHOP',
           fatos: ['4 motores intercambiáveis', '29 testes JUnit', 'RMI + Sockets TCP + MPJ/MPI + OpenCL']
         },
         {
           nome: 'Disrust (v1)',
           foco: 'Cliente P2P Nativo de Voz, Tela e Chat',
+          repositorio: 'privado (arquitetura documentada)',
           fatos: ['0 servidores centrais (iroh P2P)', 'Sem CMake/NASM/aws-lc-sys', 'Merkle-DAG em redb + WASAPI + egui/wgpu']
         },
         {
           nome: 'token-shredder-glass',
           foco: 'CLI Zero-Dependency de Compressão de Logs',
+          repositorio: 'privado (arquitetura documentada)',
           fatos: ['0 dependências npm', 'Rust · Java · Node/TS', 'Log bruto preservado localmente']
         }
       ]
@@ -101,7 +104,6 @@
       payload: {
         nome: PROFILE.name,
         email: PROFILE.email,
-        telefone: PROFILE.phone,
         github: PROFILE.github,
         linkedin: PROFILE.linkedin,
         curriculo_pdf: PROFILE.cvPath

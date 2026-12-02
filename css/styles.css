@@ -84,8 +84,8 @@
   --band-1-fg: #16322b;
   --band-2-bg: #9ac5b7;
   --band-2-fg: #16322b;
-  --band-3-bg: #6aa999;
-  --band-3-fg: #0e241e;
+  --band-3-bg: #77b3a3;
+  --band-3-fg: #0a1f1a;
   --band-4-bg: #367363;
   --band-4-fg: #eef6f3;
   --band-5-bg: #16322b;
@@ -468,16 +468,27 @@ input:focus-visible {
 }
 
 .boot-body {
-  padding: 1.2rem;
+  padding: 1.15rem 1.2rem;
   font-family: var(--font-mono);
-  font-size: 0.79rem;
+  font-size: 0.75rem;
   line-height: 1.72;
   min-height: 242px;
 }
 
 .boot-line {
-  margin-bottom: 0.3rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 0.34rem;
   word-break: break-word;
+}
+
+.boot-ok {
+  color: #68c296;
+  font-weight: 600;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .skeleton-line {
