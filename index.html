@@ -446,15 +446,15 @@
                 <div class="verified-facts">
                   <div class="fact-box">
                     <span class="fact-key">Stack</span>
-                    <span class="fact-val">Java 21 · Spring · JPA · PG</span>
+                    <span class="fact-val">Java 21 + Spring</span>
                   </div>
                   <div class="fact-box">
                     <span class="fact-key">Qualidade</span>
-                    <span class="fact-val">JUnit 5 · Mockito · MockMvc</span>
+                    <span class="fact-val">JUnit 5 + Mockito</span>
                   </div>
                   <div class="fact-box">
                     <span class="fact-key">Entrega</span>
-                    <span class="fact-val">Swagger · Docker · CI</span>
+                    <span class="fact-val">Docker + CI</span>
                   </div>
                 </div>
 
@@ -467,8 +467,8 @@
 
               <div class="topology-box">
                 <div class="topology-meta">
-                  <span>Fluxo em Camadas (REST + DTO -> Service -> JPA/PostgreSQL)</span>
-                  <span>Spring Boot + Docker + CI</span>
+                  <span>REST + DTO -&gt; Service -&gt; JPA</span>
+                  <span>Spring Boot + CI</span>
                 </div>
                 <svg class="topology-svg" viewBox="0 0 420 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado da arquitetura em camadas do Biblioteca Spring e sistemas REST">
                   <path d="M 106 82 L 154 82" stroke="#7ea896" stroke-width="1.6" class="flow-path" />
@@ -581,16 +581,16 @@
 
                 <div class="verified-facts">
                   <div class="fact-box">
-                    <span class="fact-key">Motores de execução</span>
+                    <span class="fact-key">Motores</span>
                     <span class="fact-val">4 estratégias</span>
                   </div>
                   <div class="fact-box">
-                    <span class="fact-key">Testes automatizados</span>
+                    <span class="fact-key">Testes</span>
                     <span class="fact-val">29 testes JUnit</span>
                   </div>
                   <div class="fact-box">
                     <span class="fact-key">Comunicação</span>
-                    <span class="fact-val">RMI + Sockets TCP</span>
+                    <span class="fact-val">RMI + TCP</span>
                   </div>
                 </div>
 
@@ -603,7 +603,7 @@
 
               <div class="topology-box">
                 <div class="topology-meta">
-                  <span>Coordenação RMI/TCP -> 4 Backends de Execução</span>
+                  <span>RMI/TCP -&gt; 4 Backends</span>
                   <span>29 testes JUnit</span>
                 </div>
                 <svg class="topology-svg" viewBox="0 0 420 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado dos 4 motores do AV3 Distributed Image Engine">
@@ -726,16 +726,16 @@
 
                 <div class="verified-facts">
                   <div class="fact-box">
-                    <span class="fact-key">Servidor central</span>
+                    <span class="fact-key">Servidor</span>
                     <span class="fact-val">0 (P2P iroh)</span>
                   </div>
                   <div class="fact-box">
-                    <span class="fact-key">Toolchain C/C++</span>
-                    <span class="fact-val">Sem CMake/NASM</span>
+                    <span class="fact-key">Build C/C++</span>
+                    <span class="fact-val">Sem CMake</span>
                   </div>
                   <div class="fact-box">
                     <span class="fact-key">Persistência</span>
-                    <span class="fact-val">Merkle-DAG + redb</span>
+                    <span class="fact-val">Merkle-DAG</span>
                   </div>
                 </div>
 
@@ -747,8 +747,8 @@
 
               <div class="topology-box">
                 <div class="topology-meta">
-                  <span>Malha P2P Direta (iroh + rustls + Merkle-DAG)</span>
-                  <span>Binário Nativo Windows</span>
+                  <span>Malha P2P (iroh + rustls)</span>
+                  <span>Nativo Windows</span>
                 </div>
                 <svg class="topology-svg" viewBox="0 0 420 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado da arquitetura P2P nativa do Disrust">
                   <path d="M 118 52 L 302 52" stroke="#68c296" stroke-width="1.6" class="flow-path" />
@@ -867,16 +867,16 @@
 
                 <div class="verified-facts">
                   <div class="fact-box">
-                    <span class="fact-key">Dependências npm</span>
+                    <span class="fact-key">Deps npm</span>
                     <span class="fact-val">0 pacotes</span>
                   </div>
                   <div class="fact-box">
                     <span class="fact-key">Ecossistemas</span>
-                    <span class="fact-val">Rust · Java · Node/TS</span>
+                    <span class="fact-val">Rust · Java · TS</span>
                   </div>
                   <div class="fact-box">
                     <span class="fact-key">Auditoria</span>
-                    <span class="fact-val">Log bruto preservado</span>
+                    <span class="fact-val">Log bruto local</span>
                   </div>
                 </div>
 
@@ -888,8 +888,8 @@
 
               <div class="topology-box">
                 <div class="topology-meta">
-                  <span>Hook CLI -> Compressão + Arquivo Bruto Local</span>
-                  <span>Node.js Zero-Dependency</span>
+                  <span>Hook CLI -&gt; Compressão + Log</span>
+                  <span>Node Zero-Dep</span>
                 </div>
                 <svg class="topology-svg" viewBox="0 0 420 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado do pipeline de compressão de logs do token-shredder-glass">
                   <path d="M 114 85 L 164 85" stroke="#7ea896" stroke-width="1.6" class="flow-path" />

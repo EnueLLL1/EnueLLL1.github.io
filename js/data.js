@@ -21,8 +21,8 @@
 
   const BOOT_LINES = [
     '<span><span class="boot-step">[init]</span> perfil: ' + PROFILE.name + ' (' + PROFILE.handle + ' · UNEB)</span>',
-    '<span><span class="boot-step">[svc 1/4]</span> <span class="boot-svc">biblioteca-spring</span> · Java 21 · Spring · JPA · PG</span><span class="boot-ok">[READY]</span>',
-    '<span><span class="boot-step">[svc 2/4]</span> <span class="boot-svc">av3-engine</span> · 4 motores · RMI/TCP · 29 JUnit</span><span class="boot-ok">[READY]</span>',
+    '<span><span class="boot-step">[svc 1/4]</span> <span class="boot-svc">biblioteca-spring</span> · Java 21 · Spring · PG</span><span class="boot-ok">[READY]</span>',
+    '<span><span class="boot-step">[svc 2/4]</span> <span class="boot-svc">av3-engine</span> · 4 motores · RMI/TCP · JUnit</span><span class="boot-ok">[READY]</span>',
     '<span><span class="boot-step">[svc 3/4]</span> <span class="boot-svc">disrust-p2p</span> · Rust · iroh · redb · WASAPI</span><span class="boot-ok">[READY]</span>',
     '<span><span class="boot-step">[svc 4/4]</span> <span class="boot-svc">token-shredder</span> · Node.js zero-dep CLI</span><span class="boot-ok">[READY]</span>',
     '<span><span class="boot-step">[status]</span> <span class="boot-hi">DISPONÍVEL</span> · Estágio / Back-end Júnior<span class="cursor-block" aria-hidden="true"></span></span>'
